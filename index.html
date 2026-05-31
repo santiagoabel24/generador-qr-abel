@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Abel - Generador de Códigos QR</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+    <div class="card-container">
+        <h1>QR Abel</h1>
+        <p class="subtitle">Transforma tus enlaces en códigos QR al instante</p>
+        
+        <div class="input-group">
+            <input type="url" id="linkInput" placeholder="https://ejemplo.com" autocomplete="off">
+            <button onclick="generarQR()">Generar QR</button>
+        </div>
+
+        <div id="contenedorQR" class="qr-box">
+            <p class="placeholder-text">Tu código QR aparecerá aquí</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
